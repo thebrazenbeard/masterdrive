@@ -20,6 +20,8 @@ import tempfile
 import zipfile
 
 
+import utils.transport
+import utils.session
 TARGETS = {
     "linux-amd64": ("linux", "amd64", "tar.gz"),
     "linux-arm64": ("linux", "arm64", "tar.gz"),
